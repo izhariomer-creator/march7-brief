@@ -239,7 +239,7 @@ button:hover{background:var(--ice)}button:focus-visible{outline-color:var(--ice)
 {
 const T=[
  {id:'ground',n:'What cyber is',h:.30,q:'What is cyber, in words your mother would understand?',
-  b:'Your view on five questions. They are inspiration, not a test.',l:['If every system can be broken, what does security really sell: protection, time or trust?','An attacker has to succeed once and a defender every time. Could AI turn that around?','When does an attack stop being a technical fault and become a business, legal or national crisis?','Who really pays for weak security: the company, its customers, the insurer or the state?','What will be worth attacking in 2030 that doesn’t exist today?']},
+  b:'A simple overview of the field.',l:['What is this area, and what does cyber include?','What are the main areas?','Who attacks, and what do they want?','What are companies most worried about?','What are companies doing today to protect themselves?','Where are they still exposed?']},
  {id:'technologies',n:'Technologies',h:.24,q:'Which technologies does a company actually run to protect itself?',
   b:'Ten technologies on one page. For each one:',l:['What it protects','How it works, in one sentence','The market leader and one Israeli company','Who in the company uses it every day']},
  {id:'areas',n:'Areas of cyber',h:.34,q:'What are the areas of cyber? Start with eight: cloud, identity, data, network, endpoint, applications, industrial systems and fraud.',
@@ -258,7 +258,7 @@ const T=[
   b:'One page on three laws: NIS2 and DORA in Europe, and Amendment 13 to Israel’s privacy law.',l:['Who must comply?','What do they have to do or buy?','What is the fine?','Since when, or from when?']}
 ];
 const $=s=>document.querySelector(s);
-$('#routes').insertAdjacentHTML('beforeend',T.map(t=>`<article class="task" id="${t.id}"><h3>${t.n}</h3><p class="q">${t.q}</p><dl><dt>Bring</dt><dd>${t.b}<${t.l[0].endsWith('?')?'ol':'ul'}>${t.l.map(x=>`<li>${x}</li>`).join('')}</${t.l[0].endsWith('?')?'ol':'ul'}></dd></dl></article>`).join(''));
+$('#routes').insertAdjacentHTML('beforeend',T.map(t=>`<article class="task" id="${t.id}"><h3>${t.n}</h3><p class="q">${t.q}</p><dl><dt>Bring</dt><dd>${t.b}<ul>${t.l.map(x=>`<li>${x}</li>`).join('')}</ul></dd></dl></article>`).join(''));
 $('#bars').innerHTML=[['Genie Security',5.5,'About six months old. Bought by Cyera for about $50M'],['Aegis',9,'Nine months old. Bought by Upwind for tens of millions, in shares'],['Fabrix',12,'About one year old. Bought by Silverfort for an estimated tens of millions'],['Koi Security',22,'Founded in 2024. Bought by Palo Alto Networks for about $400M']]
  .map(([n,m,d])=>`<div class="bar"><i style="width:${m/22*100}%"></i><b>${n}</b>${d}</div>`).join('');
 $('#map82').innerHTML=[
