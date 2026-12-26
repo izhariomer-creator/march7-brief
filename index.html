@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>March7 first meeting brief</title>
+<meta name="claude:search" content="A homework brief for nine partners before their first meeting about starting a cyber company. A red 3D contour map shows nine routes climbing to one summit; each route is a research task with something to bring and a challenge. Below are a section on why securing AI agents is the focus, one shared question, a chart of how quickly young Israeli cyber startups were bought, one partner's numbered proposal for finding a CEO and raising money, and a 90-minute agenda. Also called a kickoff one-pager or pre-read.">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="March7: learn your route before we move">
+<meta property="og:description" content="Homework for the first meeting">
+<meta property="og:image" content="https://izhariomer-creator.github.io/march7-brief/preview.jpg">
+<meta property="og:url" content="https://izhariomer-creator.github.io/march7-brief/">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700;800&family=Sofia+Sans:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light;--red:#c9210f;--deep:#6d0d08;--ink:#23070a;--ice:#c4f1fb;--sheet:#fff;--big:"Sofia Sans Extra Condensed","Arial Narrow",Impact,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--red);color:var(--ink);font:17px/1.5 "Sofia Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--big);font-weight:800;line-height:.95;margin:0;text-wrap:balance}
+h2{font-size:clamp(40px,5.4vw,76px)}
+p{margin:0}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+
+/* the map stays in view while the routes scroll past it */
+.stage{position:relative}
+.view{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--red)}
+.view canvas{display:block;width:100%;height:100%}
+.peak{position:absolute;left:0;top:0;padding:8px 6px;color:#fff;font-weight:700;font-size:16px;line-height:1.05;text-decoration:none;white-space:nowrap;text-shadow:0 0 5px var(--deep),0 0 12px var(--deep),0 1px 2px var(--deep);will-change:transform}
+.peak:hover,.peak.on{color:var(--ice)}
+.peak:focus-visible{outline-color:#fff}
+.peak.top{font-family:var(--big);font-size:28px;pointer-events:none}
+.nogl .peak{display:none}
+.hero{position:relative;margin-top:-100vh;margin-top:-100svh;height:100vh;height:100svh;padding:clamp(20px,4vw,56px);color:#fff;pointer-events:none;display:flex;flex-direction:column;justify-content:space-between}
+.hero h1{font-size:clamp(58px,10vw,164px);line-height:.84;max-width:4.7em;margin-top:.12em}
+.hero .who{font-weight:700;font-size:18px}
+.hero .lead{font-size:clamp(18px,1.6vw,23px);line-height:1.4;max-width:25em;text-shadow:0 0 14px var(--red)}
+
+.routes{position:relative;width:47%;background:var(--sheet)}
+.routes>header{padding:clamp(36px,5vw,72px) clamp(20px,4vw,56px) 12px}
+.routes>header p{margin-top:16px;max-width:34em}
+.task{padding:30px clamp(20px,4vw,56px) 34px;border-top:2px solid var(--ink);scroll-margin-top:22vh}
+.task:first-of-type{border-top:0}
+.task h3{font-size:clamp(34px,3.3vw,48px);color:var(--red)}
+.task .q{font-size:19px;font-weight:600;line-height:1.35;margin-top:10px}
+.task dl{margin:14px 0 0;display:grid;grid-template-columns:6.2em minmax(0,1fr);gap:8px 12px}
+dt{font-weight:700}dd{margin:0}
+dd ol,dd ul{margin:6px 0 2px;padding-left:1.35em}dd li{padding-left:3px}dd li::marker{color:var(--red);font-weight:700}
+.push{background:var(--ice);margin:0 -10px;padding:7px 10px;grid-column:1/-1;display:grid;grid-template-columns:6.2em minmax(0,1fr);gap:12px}
+
+.band{padding:clamp(48px,7vw,104px) clamp(20px,5vw,80px);position:relative}
+.in{max-width:1240px;margin:auto}
+.all{background:var(--ice)}
+.all .in,.quick .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:32px clamp(32px,6vw,96px);align-items:start}
+.all h2+p,.quick h2+p{margin-top:20px;max-width:32em}
+.all ol{margin:0;padding:0;list-style:none}
+.all li{padding:14px 0;border-top:2px solid var(--ink)}
+.all li b{display:block;font:800 30px/1 var(--big);margin-bottom:4px}
+.all li:first-child{border-top:0;padding-top:0}
+
+.quick{background:#fff}
+.bar{margin-bottom:20px}
+.bar i{display:block;height:44px;background:var(--red);margin-bottom:6px}
+.bar b{font:800 28px/1 var(--big);margin-right:8px}
+.nums{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;border-top:2px solid var(--ink);padding-top:26px}
+.nums b{display:block;font:800 clamp(48px,6vw,84px)/.9 var(--big)}
+.src{grid-column:1/-1;font-size:14px}
+
+.ai{background:var(--ink);color:#fff}
+.ai h3{font-size:clamp(32px,3.4vw,46px);margin:44px 0 18px}
+.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));color:var(--ink)}
+.flow div{background:var(--ice);padding:26px 28px 28px 58px;clip-path:polygon(0 0,calc(100% - 30px) 0,100% 50%,calc(100% - 30px) 100%,0 100%,30px 50%);margin-right:-22px;padding-right:44px}
+.flow div:first-child{clip-path:polygon(0 0,calc(100% - 30px) 0,100% 50%,calc(100% - 30px) 100%,0 100%);padding-left:28px}
+.flow div:nth-child(2){background:#fff}.flow div:last-child{background:#ff8d75;margin-right:0;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,30px 50%);padding-right:28px}
+.flow b{font:800 clamp(38px,4.4vw,62px)/1 var(--big)}.flow p{margin-top:12px}
+.why{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(32px,6vw,96px)}
+.why ul{margin:0;padding:0;list-style:none}.why li{padding:12px 0;border-top:1px solid #8b6a6c}.why li:first-child{border:0;padding-top:0}
+.ai .src{margin-top:28px}
+.nim{background:var(--red);color:#fff}
+.nh{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:16px clamp(32px,6vw,96px);align-items:end}
+.nim ol{margin:0;padding-left:1.5em}.nim li{padding-left:4px}.nim li::marker{font:800 1.25em var(--big);color:var(--ice)}
+.run{display:flex;gap:4px;margin:36px 0 30px;color:var(--ink)}.run div{background:#fff;padding:14px}.run div:nth-child(2){background:var(--ice)}.run div:nth-child(3){background:#ffb3a3}
+.run b{display:block;font:800 clamp(26px,3vw,40px)/1 var(--big)}
+.pl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(24px,4vw,56px)}
+.pl h4{font:800 28px/1 var(--big);margin:0 0 10px}.pl li{margin-bottom:10px}
+.pl .win{display:flex;align-items:center;background:var(--ice);color:var(--ink);padding:20px 24px;font:800 clamp(48px,6vw,84px)/1 var(--big)}.nim .win li::marker{font-size:.6em;color:var(--red)}
+
+.night{background:var(--ink);color:#fff}
+.time{display:flex;gap:4px;margin:36px 0 30px}
+.time div{padding:16px 14px;color:var(--ink);background:#fff}
+.time div:nth-child(2){background:#ff8d75}.time div:nth-child(3){background:var(--ice)}
+.time b{display:block;font:800 clamp(32px,4vw,52px)/1 var(--big)}
+.fin{display:flex;gap:20px 32px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.fin p{max-width:36em}
+button{font:700 17px "Sofia Sans",system-ui,sans-serif;min-height:52px;padding:0 24px;border:0;background:#fff;color:var(--ink);cursor:pointer}
+button:hover{background:var(--ice)}button:focus-visible{outline-color:var(--ice)}
+
+@media screen and (max-width:820px){
+ .view{top:-60vh;top:-60svh;z-index:2}
+ .hero{z-index:3}
+ .hero h1{font-size:clamp(58px,17.5vw,120px);max-width:6.2em}
+ .routes{width:100%}
+ .task{scroll-margin-top:44vh}
+ .peak{font-size:14px;padding:6px 3px}.peak.top{font-size:23px}
+ .all .in,.quick .in,.nh,.pl,.flow,.why{grid-template-columns:minmax(0,1fr)}
+ .flow div,.flow div:first-child,.flow div:last-child{clip-path:none;margin:0 0 4px;padding:22px}.nums{grid-template-columns:1fr 1fr}
+}
+@media screen and (max-width:560px){
+ .time,.run{flex-direction:column}.time div,.run div{flex:none!important}
+}
+@media print{
+ html,body{background:var(--ink)}
+ @page{size:1200px 2560px;margin:0}
+ *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ .view{position:relative;height:720px}.hero{height:720px;margin-top:-720px}
+ .hero h1{font-size:122px}.hero .lead{font-size:20px;max-width:22em}
+ .routes{width:100%;display:grid;grid-template-columns:repeat(3,1fr);padding:0 40px 30px;gap:0 32px}
+ .routes>header{grid-column:1/-1;padding:36px 0 20px}.task,.task:first-of-type{border-top:2px solid var(--ink);padding:16px 0 20px;font-size:15px;line-height:1.4}
+ .task h3{font-size:34px}.task .q{font-size:16px}.task dl,.push{grid-template-columns:5em minmax(0,1fr)}
+ .band{padding:40px}h2{font-size:52px}.nums b{font-size:56px}.ai h3{font-size:32px;margin:24px 0 12px}.ai{font-size:15px}.flow b{font-size:44px}.ai .src{margin-top:16px}.pl{font-size:15px;gap:20px 36px}.run{margin:22px 0}
+ .all li{padding:9px 0}.bar{margin-bottom:12px}.bar i{height:24px}.time{margin:22px 0}button{display:none}
+ .band,.task{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<div class="stage">
+ <div class="view" id="view"><canvas id="gl" role="img" aria-label="Contour map of a red mountain landscape. Nine routes climb from nine hills to one summit, the first meeting."></canvas></div>
+ <header class="hero">
+  <div><p class="who">March7 Initiative, homework for the first meeting</p>
+  <h1>Learn your route before we move</h1></div>
+  <p class="lead">In the army nobody walked a night navigation before learning the route. Cyber is new ground for us. Nine of us, nine routes: take one, give it 90 minutes, then teach it to the rest in five.</p>
+ </header>
+ <section class="routes" id="routes">
+  <header><h2>Nine routes, one each</h2>
+  <p>Use any AI you like for the first draft. Then check it with one human who works in the field, because all nine of us can get the same AI answer. One page or one slide, no decks.</p></header>
+ </section>
+</div>
+
+<section class="band ai"><div class="in">
+ <div class="nh"><h2>Our ground is AI security</h2>
+ <p>Traditional cyber belongs to giants with decades of products and experts. We leave it to them. Companies are now giving work to AI agents, and those agents need protecting, limiting and sometimes stopping. This sandbox is new for everyone, so it is where our late start costs us least.</p></div>
+ <h3>An agent can go wrong in three places</h3>
+ <div class="flow">
+  <div><b>It reads</b><p><strong>Tricked.</strong> A hidden instruction in an email or web page takes over the agent.</p><p><strong>Leaking.</strong> Staff and agents pass company secrets to AI tools.</p></div>
+  <div><b>It decides</b><p><strong>Untested.</strong> Nobody attacked the agent in a closed sandbox before it went live.</p><p><strong>Unexplained.</strong> Nobody can prove why it did what it did, or who is responsible.</p></div>
+  <div><b>It acts</b><p><strong>Too much access.</strong> The agent holds keys to systems it doesn’t need.</p><p><strong>Out of control.</strong> It pays, deletes or sends something, and nothing stops it in time.</p></div>
+ </div>
+ <div class="why">
+  <div><h3>Why there could be a place for us</h3><ul>
+   <li><strong>The experts are new here too.</strong> Nobody has 20 years of experience in securing AI agents.</li>
+   <li><strong>It is not only a technical problem.</strong> Who approves an agent, who is liable and who insures it are legal, financial and management questions. That is us.</li>
+   <li><strong>The money is already moving.</strong> Security for AI had the most seed rounds of any Israeli cyber area in 2026: 10 of 51. F5 agreed to buy Zenity, which secures AI agents, for a reported $900M or more.</li></ul></div>
+  <div><h3>Why there might not be</h3><ul>
+   <li><strong>The giants have noticed.</strong> F5, Cisco and Palo Alto Networks all bought, or agreed to buy, Israeli companies in this area in 2026.</li>
+   <li><strong>AI platforms may build it in.</strong> Protection that comes free with the model is hard to sell.</li>
+   <li><strong>So the question is:</strong> which of the six problems above will still be open in two years, and which one can nine people like us reach first?</li></ul></div>
+ </div>
+ <p class="src">Sources: <a href="https://en.globes.co.il/en/article-israeli-cybersecurity-startups-raise-51b-in-2026-1001566789">Globes</a> on seed rounds, <a href="https://www.calcalistech.com/ctechnews/article/hj00hwbxgqe">CTech</a> on Zenity and Cisco, <a href="https://calcalistech.com/ctechnews/article/nu6ccmpyw">CTech</a> on Palo Alto Networks.</p>
+</div></section>
+
+<section class="band all"><div class="in">
+ <div><h2>Then all nine of us answer this: where in AI security can we enter?</h2>
+ <p>Bring one idea, even a bad one. Write these five lines and send them to the group the evening before, so that nobody is influenced by whoever speaks first.</p></div>
+ <ol>
+  <li><b>Who is hurting?</b>A job title at a type of company, not “enterprises”.</li>
+  <li><b>What do they do about it today?</b>If the answer is nothing, ask why they would start paying.</li>
+  <li><b>Why now?</b>What changed in the last 12 months that makes this possible or urgent?</li>
+  <li><b>Why us?</b>Name the person among the nine who can open the first door.</li>
+  <li><b>What kills it?</b>The strongest reason to drop the idea, in your own words.</li>
+ </ol>
+</div></section>
+
+<section class="band quick"><div class="in">
+ <div><h2>Some were bought before their first birthday</h2>
+ <p>Four Israeli cyber startups bought in 2026, by age at the deal. Genie reportedly had five employees. Before we get excited, ask what the buyers were paying for, and whether we have it or need to find it.</p></div>
+ <div id="bars"></div>
+ <div class="nums">
+  <p><b>$5.1B</b>raised by Israeli cyber startups in 2026, the same as in 2025</p>
+  <p><b>96</b>funding rounds, down from 136. The same money, fewer winners</p>
+  <p><b>$9.6M</b>average seed round for first-time founders. Repeat founders got $14.1M</p>
+  <p><b>29</b>Israeli cyber companies acquired, up from 23</p>
+ </div>
+ <p class="src">Ages are approximate and most prices are press estimates. Sources: YL Ventures 2026 report via <a href="https://en.globes.co.il/en/article-israeli-cybersecurity-startups-raise-51b-in-2026-1001566789">Globes</a> and <a href="https://www.tmcnet.com/usubmit/-israeli-cybersecurity-startups-raise-51-billion-2026-as-/2026/12/08/10492361.htm">TMCnet</a>; <a href="https://www.timesofisrael.com/six-month-old-israeli-startup-is-bought-by-cyber-unicorn-cyera-for-about-50-million/">Genie</a>, <a href="https://www.calcalistech.com/ctechnews/article/rjyzul11cfx">Aegis</a>, <a href="https://www.calcalistech.com/ctechnews/article/sjht00x0awx">Fabrix</a>, <a href="https://calcalistech.com/ctechnews/article/nu6ccmpyw">Koi</a>. Checked 26 December 2026.</p>
+</div></section>
+
+<section class="band nim"><div class="in">
+ <h2>What Nimrod proposes</h2>
+ <div class="run">
+  <div style="flex:2"><b>2 months</b>Find a CEO</div>
+  <div style="flex:1"><b>1 month</b>Four ideas</div>
+  <div style="flex:6"><b>Up to 6 months</b>Raise the seed round</div>
+ </div>
+ <div class="pl">
+  <div><h4>Start equal</h4><ol>
+   <li>Each of us puts in the same amount and gets the same percentage. Nothing to register yet: we are a “company in formation”, or later a partnership. (Relax, Arele, you can already expense it.)</li></ol></div>
+  <div><h4>Find the CEO</h4><ol start="2">
+   <li>A small team has one goal: bring three to six CEO candidates within two months.</li>
+   <li>Cyber experience is a must. A past cyber exit is a very strong preference, and so is coming without partners at first.</li>
+   <li>All nine of us choose, by a large majority or even unanimously.</li></ol></div>
+  <div><h4>Choose the idea</h4><ol start="5">
+   <li>The CEO gets a good salary from day one and a first task: four cyber company ideas within a month. The small team cuts them to two.</li>
+   <li>The nine of us choose the one to run with, and the CEO gets, say, three votes. Pro tip: it will change a few more times.</li></ol></div>
+  <div><h4>Raise and govern</h4><ol start="7">
+   <li>The CEO’s second task: an eight-figure seed round within half a year, at most.</li>
+   <li>The first board is three of us plus the CEO, who has two votes.</li>
+   <li>All nine meet once a month for A&amp;U: arak and updates.</li></ol></div>
+  <div><h4>Commit</h4><ol start="10">
+   <li>Everyone involved must go through a body hair procedure, either what Omri does or what Mizrahi does. A team will be set up for this, of course.</li></ol></div>
+  <div class="win"><ol start="11"><li>Victory</li></ol></div>
+ </div>
+</div></section>
+
+<section class="band night"><div class="in">
+ <h2>The meeting takes 90 minutes</h2>
+ <div class="time">
+  <div style="flex:45"><b>45 min</b>Nine routes, five minutes each, no interruptions</div>
+  <div style="flex:30"><b>30 min</b>Discuss our nine ideas and Nimrod’s proposal</div>
+  <div style="flex:15"><b>15 min</b>Give every action item an owner and a date</div>
+ </div>
+ <div class="fin"><p>We leave with action items for the next move.</p>
+ <button id="copy" type="button">Copy the homework as text</button></div>
+</div></section>
+
+<script>
+{
+const T=[
+ {id:'ground',n:'What cyber is',h:.30,q:'What is cyber, in words your mother would understand?',
+  b:'Ten guiding answers, two sentences each.',l:['What exactly is being protected?','Who attacks, and what do they want?','How do they usually get in?','What does an attack cost a company?','Who in the company is responsible?','How is cyber different from IT?','Where does defence fail most often?','How do cyber companies make money?','Why is Israel strong in it?','What has AI changed?'],
+  p:'Tell one real attack in two minutes. Who lost money, who got blamed, and who got paid to fix it?'},
+ {id:'technologies',n:'Technologies',h:.24,q:'Which technologies does a company actually run to protect itself?',
+  b:'Ten technologies on one page. For each one:',l:['What it protects','How it works, in one sentence','The market leader and one Israeli company','Who in the company uses it every day'],
+  p:'Which of the ten could AI make worthless within three years?'},
+ {id:'areas',n:'Areas of cyber',h:.34,q:'What are the areas of cyber? Start with eight: cloud, identity, data, network, endpoint, applications, industrial systems and fraud.',
+  b:'One map of the eight areas. For each one:',l:['Three leading companies','Crowded, open or dying','One problem nobody has solved well'],
+  p:'Which of the eight changes most once AI agents do the work? That is where we look first.'},
+ {id:'agentic',n:'Agentic cyber',h:.40,q:'What is agentic cyber? Cover three sides: agents that attack, agents that defend, and agents that need protecting.',
+  b:'One real example of each side, and five answers.',l:['What can an agent do that ordinary software can’t?','What access do companies give their agents?','What has already gone wrong?','Which five companies protect agents?','What is still unsolved?'],
+  p:'In 2025 Anthropic reported a spying campaign in which AI did 80 to 90% of the work. What breaks when both sides run without people?',s:'https://anthropic.com/news/disrupting-AI-espionage'},
+ {id:'no-background',n:'No background',h:.25,q:'Why can people with no cyber background do this nowadays, and what must they still know?',
+  b:'Five reasons, two lists and three names.',l:['Five things that changed and make it possible now','Ten concepts all nine of us must learn','The roles we must hire, starting with the CEO','Three cyber companies started by outsiders'],
+  p:'AI alone is not our entry ticket. So what is?'},
+ {id:'money',n:'Exits and funding',h:.37,q:'In which areas did Israeli companies really exit or raise money in the last three years?',
+  b:'Twelve deals in one table: six exits and six funding rounds.',l:['Company, area and year founded','Exit price or money raised','Buyer or lead investor','Below the table: the three hottest areas'],
+  p:'Where is the money already late, and where is it still early?'},
+ {id:'fast-exits',n:'Fast exits',h:.29,q:'Which Israeli cyber companies were bought within two years of being founded?',
+  b:'Ten companies. For each one:',l:['Age and price at the deal','The buyer, and why it bought','Team size and money raised','What the founders did before'],
+  p:'Were they bought for the product, the people, or to keep them from a rival?'},
+ {id:'buyers',n:'The buyers',h:.33,q:'Who signs the cheque for security, and what makes them sign?',
+  b:'Two real conversations with a security chief or IT manager, five answers from each.',l:['What are your three biggest worries?','Who approves the budget?','What did you buy last, and why?','How long did it take to buy?','Would you buy from a startup with no customers?'],
+  p:'What did they buy that they regret, and what do they still do in Excel?'},
+ {id:'rules',n:'Law and rules',h:.27,q:'Which laws force companies to spend on security?',
+  b:'One page on three laws: NIS2 and DORA in Europe, and Amendment 13 to Israel’s privacy law.',l:['Who must comply?','What do they have to do or buy?','What is the fine?','Since when, or from when?'],
+  p:'We all have day jobs. Who owns an idea one of us has on a Tuesday night? Read your own contract first.'}
+];
+const $=s=>document.querySelector(s);
+$('#routes').insertAdjacentHTML('beforeend',T.map(t=>`<article class="task" id="${t.id}"><h3>${t.n}</h3><p class="q">${t.q}</p><dl><dt>Bring</dt><dd>${t.b}<${t.l[0].endsWith('?')?'ol':'ul'}>${t.l.map(x=>`<li>${x}</li>`).join('')}</${t.l[0].endsWith('?')?'ol':'ul'}></dd><div class="push"><dt>Challenge</dt><dd>${t.p}${t.s?` <a href="${t.s}">Source</a>`:''}</dd></div></dl></article>`).join(''));
+$('#bars').innerHTML=[['Genie Security',5.5,'About six months old. Bought by Cyera for about $50M'],['Aegis',9,'Nine months old. Bought by Upwind for tens of millions, in shares'],['Fabrix',12,'About one year old. Bought by Silverfort for an estimated tens of millions'],['Koi Security',22,'Founded in 2024. Bought by Palo Alto Networks for about $400M']]
+ .map(([n,m,d])=>`<div class="bar"><i style="width:${m/22*100}%"></i><b>${n}</b>${d}</div>`).join('');
+$('#copy').onclick=async e=>{
+ const s='March7 Initiative: homework for the first meeting\nTake one route, give it 90 minutes, teach it in five.\n\n'+T.map(t=>`*${t.n}*\n${t.q}\nBring: ${t.b}\n${t.l.map(x=>'- '+x).join('\n')}\nChallenge: ${t.p}`).join('\n\n')+'\n\n*Our focus: AI security*\nTraditional cyber belongs to the giants. AI agents are new for everyone. They can be tricked, leak, go untested, act without explanation, hold too much access or run out of control. Which of these six will still be open in two years?\n\n*Everyone: where in AI security can we enter?*\nWho is hurting? What do they do about it today? Why now? Why us? What kills it?\nSend your five lines the evening before.';
+ const b=e.currentTarget;
+ try{await navigator.clipboard.writeText(s);b.textContent='Copied, paste it in the group'}catch{b.textContent='Copying is blocked here'}
+ setTimeout(()=>b.textContent='Copy the homework as text',3000)};
+
+/* ---- terrain ---- */
+const N=T.length,HL=T.map((t,i)=>{const a=-Math.PI/2+i/N*Math.PI*2+.2,r=i%2?.74:.62;return{x:Math.cos(a)*r,z:Math.sin(a)*r*.92,a,h:t.h}});
+const hash=(x,y)=>{const s=Math.sin(x*127.1+y*311.7)*43758.5453;return s-Math.floor(s)};
+const noise=(x,y)=>{const i=Math.floor(x),j=Math.floor(y),f=x-i,g=y-j,u=f*f*(3-2*f),v=g*g*(3-2*g);return(hash(i,j)*(1-u)+hash(i+1,j)*u)*(1-v)+(hash(i,j+1)*(1-u)+hash(i+1,j+1)*u)*v};
+const fbm=(x,y)=>noise(x,y)*.5+noise(x*2.1+7,y*2.1)*.27+noise(x*4.3,y*4.3+3)*.14+noise(x*9,y*9)*.05;
+const ridge=(x,y)=>{let s=0,a=.5,f=1;for(let i=0;i<4;i++){s+=a*(1-Math.abs(noise(x*f+i*7,y*f+i*3)*2-1));a*=.48;f*=2.1}return s};
+const H=(x,z)=>{
+ const wx=x+(fbm(x*3+9,z*3)-.48)*.34,wz=z+(fbm(x*3,z*3+20)-.48)*.34,g=(cx,cz,s)=>Math.exp(-Math.sqrt((x*.6+wx*.4-cx)**2+(z*.6+wz*.4-cz)**2+.0009)/s);
+ const rg=ridge(x*3.1+4,z*3.1+1);
+ let h=.72*g(0,0,.2);
+ for(const p of HL)h+=p.h*1.15*g(p.x,p.z,.105);
+ const r=Math.hypot(x,z);
+ return h*(.62+.5*rg)+rg*.13*(.4+Math.min(1,r))-.03};
+const path=i=>{const p=HL[i],o=[];for(let k=0;k<=90;k++){const t=k/90,s=Math.sin(t*Math.PI),w=(Math.sin(t*9+i*2)*.045+Math.sin(t*4+i)*.07)*s;o.push([p.x*(1-t)-Math.sin(p.a)*w,p.z*(1-t)+Math.cos(p.a)*w])}return o};
+
+const view=$('#view'),cv=$('#gl'),gl=cv.getContext('webgl2',{antialias:true,preserveDrawingBuffer:true});
+if(!gl)document.documentElement.classList.add('nogl');
+else{
+ const G=340,S=1.9,P=new Float32Array((G+1)**2*6),I=new Uint32Array(G*G*6);
+ let q=0;for(let j=0;j<=G;j++)for(let i=0;i<=G;i++){const x=(i/G*2-1)*S,z=(j/G*2-1)*S,e=.006,h=H(x,z);P.set([x,h,z,(H(x-e,z)-H(x+e,z))/(2*e),1,(H(x,z-e)-H(x,z+e))/(2*e)],q);q+=6}
+ q=0;for(let j=0;j<G;j++)for(let i=0;i<G;i++){const a=j*(G+1)+i;I.set([a,a+1,a+G+1,a+1,a+G+2,a+G+1],q);q+=6}
+ const c=document.createElement('canvas');c.width=c.height=3072;const x=c.getContext('2d');x.fillStyle='#000';x.fillRect(0,0,3072,3072);x.lineCap='round';x.lineWidth=11;
+ const px=v=>(v/S+1)*1536;
+ T.forEach((_,i)=>{const p=path(i);for(let k=0;k<90;k++){x.strokeStyle=`rgb(255,${Math.round(k/90*255)},${(i+1)*25})`;x.beginPath();x.moveTo(px(p[k][0]),px(p[k][1]));x.lineTo(px(p[k+1][0]),px(p[k+1][1]));x.stroke()}});
+ const sh=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(o));return o};
+ const pr=gl.createProgram();
+ gl.attachShader(pr,sh(gl.VERTEX_SHADER,`#version 300 es
+ in vec3 p,n;uniform mat4 m;uniform float rise;out vec3 w,nn;void main(){w=p;nn=n;gl_Position=m*vec4(p.x,p.y*rise,p.z,1.);}`));
+ gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,`#version 300 es
+ precision highp float;in vec3 w,nn;uniform sampler2D tx;uniform float t,sel,draw,hero;uniform vec2 res;uniform vec3 torch;out vec4 o;
+ float line(float h,float k,float wd){float f=h/k,d=abs(fract(f-.5)-.5)/fwidth(f);return 1.-smoothstep(wd-.6,wd+.6,d);}
+ void main(){
+  vec3 n=normalize(nn);vec3 bg=vec3(.788,.129,.059);
+  float l=dot(n,normalize(vec3(-.7,.75,-.35)));
+  vec3 c=mix(vec3(.36,.035,.03),vec3(.80,.13,.06),smoothstep(-.15,.75,l));
+  c=mix(c,vec3(1.,.42,.27),smoothstep(.72,1.05,l)*.55+smoothstep(.35,.85,w.y)*.3);
+  float d=length(w.xz-torch.xy);c+=vec3(.42,.17,.1)*exp(-d*d*14.)*torch.z;
+  vec2 s=gl_FragCoord.xy/res;float fade=1.-smoothstep(1.15,1.8,length(w.xz));
+  fade*=1.-hero*(res.x>res.y?1.-smoothstep(.3,.56,s.x):max(smoothstep(.6,.78,s.y),1.-smoothstep(.2,.32,s.y)));
+  float a=line(w.y,.022,.45)*.42,b=line(w.y,.11,1.)*.85;
+  c=mix(c,vec3(1.,.89,.84),max(a,b)*smoothstep(.02,.06,w.y));
+  vec3 r=texture(tx,(w.xz/1.9+1.)*.5).rgb;
+  if(r.r>.04){float g=r.g/r.r,id=r.b/r.r*10.2-1.;
+   float on=step(g,draw),is=sel<-.5?1.:1.-step(.5,abs(id-sel));
+   float pu=exp(-pow((fract(t*.16+id*.37)-g)*16.,2.));
+   vec3 rc=mix(vec3(.77,.95,.985),vec3(1.),pu);
+   c=mix(c,vec3(.16,.02,.03),smoothstep(.04,.4,r.r)*on*mix(.35,.8,is));
+   c=mix(c,rc,smoothstep(.45,.8,r.r)*on*mix(.3,1.,is));}
+  o=vec4(mix(bg,c,fade),1.);}`));
+ gl.linkProgram(pr);gl.useProgram(pr);
+ const buf=(k,d)=>{gl.bindBuffer(k,gl.createBuffer());gl.bufferData(k,d,gl.STATIC_DRAW)};
+ buf(gl.ARRAY_BUFFER,P);buf(gl.ELEMENT_ARRAY_BUFFER,I);
+ [['p',0],['n',12]].forEach(([k,o])=>{const l=gl.getAttribLocation(pr,k);gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,3,gl.FLOAT,false,24,o)});
+ gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,c);gl.generateMipmap(gl.TEXTURE_2D);
+ gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);
+ const af=gl.getExtension('EXT_texture_filter_anisotropic');if(af)gl.texParameterf(gl.TEXTURE_2D,af.TEXTURE_MAX_ANISOTROPY_EXT,8);
+ gl.enable(gl.DEPTH_TEST);
+ const U=k=>gl.getUniformLocation(pr,k),u={m:U('m'),t:U('t'),sel:U('sel'),draw:U('draw'),hero:U('hero'),res:U('res'),torch:U('torch'),rise:U('rise')};
+
+ view.insertAdjacentHTML('beforeend',T.map(t=>`<a class="peak" href="#${t.id}">${t.n}</a>`).join('')+'<span class="peak top" aria-hidden="true">First meeting</span>');
+ const L=[...view.querySelectorAll('.peak')],pts=[...HL.map(p=>[p.x,H(p.x,p.z)+.05,p.z]),[0,H(0,0)+.07,0]];
+ let hover=-1;L.slice(0,N).forEach((a,i)=>{a.onpointerenter=a.onfocus=()=>hover=i;a.onpointerleave=a.onblur=()=>hover=-1});
+
+ const calm=matchMedia('(prefers-reduced-motion: reduce)');
+ let cam=null,W=view.clientWidth||1,Hh=view.clientHeight||1,seen=true,active=-1,tor=[.2,.2,0],mouse=null,t0=performance.now(),last=t0,M;
+ const size=new ResizeObserver(()=>{const d=Math.min(devicePixelRatio||1,innerWidth<821?2:1.6);W=view.clientWidth;Hh=view.clientHeight;cv.width=W*d;cv.height=Hh*d;gl.viewport(0,0,cv.width,cv.height)});size.observe(view);
+ const vis=new IntersectionObserver(e=>seen=e[0].isIntersecting);vis.observe(view);
+ view.addEventListener('pointermove',e=>{const b=view.getBoundingClientRect();mouse=[(e.clientX-b.left)/W*2-1,1-(e.clientY-b.top)/Hh*2]});
+ view.addEventListener('pointerleave',()=>mouse=null);
+ const arts=[...document.querySelectorAll('.task')];
+ const pick=()=>{const small=innerWidth<821,y=innerHeight*(small?.62:.5);active=-1;
+  if(arts[0].getBoundingClientRect().top<y)arts.forEach((a,i)=>{if(a.getBoundingClientRect().top<y)active=i})};
+ addEventListener('scroll',pick,{passive:true});
+ const goal=t=>{const small=innerWidth<821,sway=calm.matches?0:Math.sin(t*.13)*.22;
+  if(active<0)return{hero:1,x:0,y:.1,z:0,az:.35+sway,el:small?1:.95,d:small?Math.max(2.9,1.65*Hh/W+.6):2.65,ox:small?0:.38,oy:small?(W<560?-.08:-.2):-.1};
+  const p=HL[active];return{hero:0,x:p.x*.72,y:.2,z:p.z*.72,az:Math.atan2(p.x,p.z)+.75+sway*.5,el:.5,d:small?2.7:1.75,ox:small?0:.47,oy:small?-.62:-.02}};
+ const frame=now=>{requestAnimationFrame(frame);if(!seen&&cam)return;
+  const dt=Math.min(.05,(now-last)/1000);last=now;const t=(now-t0)/1000,g=goal(t);
+  if(!cam)cam={...g};const k=calm.matches?1:1-Math.exp(-dt*2.6);
+  for(const n in g){let d=g[n]-cam[n];if(n==='az')d=Math.atan2(Math.sin(d),Math.cos(d));cam[n]+=d*k}
+  const{az,el,d}=cam,ex=cam.x+Math.sin(az)*Math.cos(el)*d,ey=cam.y+Math.sin(el)*d,ez=cam.z+Math.cos(az)*Math.cos(el)*d;
+  const f=[(cam.x-ex)/d,(cam.y-ey)/d,(cam.z-ez)/d],rl=Math.hypot(f[2],f[0]),r=[-f[2]/rl,0,f[0]/rl],up=[r[1]*f[2]-r[2]*f[1],r[2]*f[0]-r[0]*f[2],r[0]*f[1]-r[1]*f[0]];
+  const fy=2.1,fx=fy*Hh/W,n=.05,fa=12,A=(fa+n)/(n-fa),B=2*fa*n/(n-fa),dot=(a)=>a[0]*ex+a[1]*ey+a[2]*ez,z=[-f[0],-f[1],-f[2]];
+  const row=(a,s,o)=>[a[0]*s-z[0]*o,a[1]*s-z[1]*o,a[2]*s-z[2]*o,-dot(a)*s+dot(z)*o];
+  const R=[row(r,fx,cam.ox),row(up,fy,cam.oy),[z[0]*A,z[1]*A,z[2]*A,-dot(z)*A+B],[-z[0],-z[1],-z[2],dot(z)]];
+  M=new Float32Array(16);for(let i=0;i<4;i++)for(let j=0;j<4;j++)M[j*4+i]=R[i][j];
+  let tx=0,tz=0,tp=0;
+  if(mouse){const a=(mouse[0]-cam.ox)/fx,b=(mouse[1]-cam.oy)/fy,v=[0,1,2].map(i=>f[i]+r[i]*a+up[i]*b);if(v[1]<-.05){const s=(.15-ey)/v[1];tx=ex+v[0]*s;tz=ez+v[2]*s;tp=1}}
+  else{const p=active>=0?HL[active]:{x:Math.cos(t*.4)*.5,z:Math.sin(t*.4)*.5};tx=p.x;tz=p.z;tp=.6}
+  tor=tor.map((v,i)=>v+([tx,tz,tp][i]-v)*Math.min(1,k*2.4));
+  const in_=calm.matches?1:Math.min(1,t/2.2),ease=1-(1-in_)**3,sel=hover>=0?hover:active;
+  gl.clearColor(.788,.129,.059,1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+  gl.uniformMatrix4fv(u.m,false,M);gl.uniform1f(u.t,calm.matches?0:t);gl.uniform1f(u.sel,sel);gl.uniform1f(u.hero,cam.hero);gl.uniform2f(u.res,cv.width,cv.height);gl.uniform1f(u.draw,calm.matches?1.1:Math.max(0,(t-1.2)/2.4));gl.uniform3f(u.torch,...tor);gl.uniform1f(u.rise,ease);
+  gl.drawElements(gl.TRIANGLES,I.length,gl.UNSIGNED_INT,0);
+  L.forEach((a,i)=>{const p=pts[i],y=p[1]*ease,w=R[3][0]*p[0]+R[3][1]*y+R[3][2]*p[2]+R[3][3],cx=(R[0][0]*p[0]+R[0][1]*y+R[0][2]*p[2]+R[0][3])/w,cy=(R[1][0]*p[0]+R[1][1]*y+R[1][2]*p[2]+R[1][3])/w;
+   const hw=a.offsetWidth/2;let X=(cx+1)/2*W;if(active<0)X=Math.min(W-hw-4,Math.max(hw+4,X));
+   const show=(active<0||i===active||i===N);a.style.visibility=show?'visible':'hidden';a.classList.toggle('on',i===sel);
+   a.style.transform=`translate(${X}px,${(1-cy)/2*Hh}px) translate(-50%,-100%)`});
+ };
+ pick();requestAnimationFrame(frame);
+}
+}
+</script>
+</body>
+</html>
