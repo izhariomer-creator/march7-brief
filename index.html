@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>March7 first meeting brief</title>
-<meta name="claude:search" content="A homework brief for nine partners before their first meeting about starting a cyber company. A red 3D contour map shows nine routes climbing to one summit; each route is a research task with something to bring and a challenge. Below are a section on why securing AI agents is the focus, one shared question, a chart of how quickly young Israeli cyber startups were bought, one partner's numbered proposal for finding a CEO and raising money, and a 90-minute agenda. Also called a kickoff one-pager or pre-read.">
+<meta name="claude:search" content="A homework brief for nine partners before their first meeting about starting a cyber company. A red 3D contour map shows nine routes climbing to one summit; each route is a research task with something to bring. Below are a section on why securing AI agents is the focus, a map comparing Unit 8200 skills with what AI agents allow, one shared question, a chart of how quickly young Israeli cyber startups were bought, one partner's numbered proposal for finding a CEO and raising money, and a 90-minute agenda. Also called a kickoff one-pager or pre-read.">
 <meta name="robots" content="noindex,nofollow">
 <meta property="og:title" content="March7: learn your route before we move">
 <meta property="og:description" content="Homework for the first meeting">
@@ -45,7 +45,6 @@ a{color:inherit;text-underline-offset:3px}
 .task dl{margin:14px 0 0;display:grid;grid-template-columns:6.2em minmax(0,1fr);gap:8px 12px}
 dt{font-weight:700}dd{margin:0}
 dd ol,dd ul{margin:6px 0 2px;padding-left:1.35em}dd li{padding-left:3px}dd li::marker{color:var(--red);font-weight:700}
-.push{background:var(--ice);margin:0 -10px;padding:7px 10px;grid-column:1/-1;display:grid;grid-template-columns:6.2em minmax(0,1fr);gap:12px}
 
 .band{padding:clamp(48px,7vw,104px) clamp(20px,5vw,80px);position:relative}
 .in{max-width:1240px;margin:auto}
@@ -75,6 +74,13 @@ dd ol,dd ul{margin:6px 0 2px;padding-left:1.35em}dd li{padding-left:3px}dd li::m
 .why{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(32px,6vw,96px)}
 .why ul{margin:0;padding:0;list-style:none}.why li{padding:12px 0;border-top:1px solid #8b6a6c}.why li:first-child{border:0;padding-top:0}
 .ai .src{margin-top:28px}
+.u82{background:#fff}
+#map82{margin-top:40px}
+.cap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,3fr) minmax(0,5fr);gap:12px clamp(24px,4vw,56px);padding:20px 0;border-top:2px solid var(--ink);align-items:start}
+.cap h3{font-size:clamp(28px,2.6vw,36px);margin-bottom:6px}
+.lvl b{display:block;font:800 26px/1 var(--big);margin-bottom:9px;color:var(--red)}
+.lvl span{display:flex;gap:4px}.lvl i{flex:1;height:26px;background:#f3d9d4}.lvl .f{background:var(--red)}
+.so{font:800 clamp(28px,3vw,42px)/1.08 var(--big);background:var(--ice);padding:24px 28px;margin:20px 0 24px;text-wrap:balance}
 .nim{background:var(--red);color:#fff}
 .nh{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:16px clamp(32px,6vw,96px);align-items:end}
 .nim ol{margin:0;padding-left:1.5em}.nim li{padding-left:4px}.nim li::marker{font:800 1.25em var(--big);color:var(--ice)}
@@ -101,7 +107,7 @@ button:hover{background:var(--ice)}button:focus-visible{outline-color:var(--ice)
  .routes{width:100%}
  .task{scroll-margin-top:44vh}
  .peak{font-size:14px;padding:6px 3px}.peak.top{font-size:23px}
- .all .in,.quick .in,.nh,.pl,.flow,.why{grid-template-columns:minmax(0,1fr)}
+ .all .in,.quick .in,.nh,.pl,.flow,.why,.cap{grid-template-columns:minmax(0,1fr)}
  .flow div,.flow div:first-child,.flow div:last-child{clip-path:none;margin:0 0 4px;padding:22px}.nums{grid-template-columns:1fr 1fr}
 }
 @media screen and (max-width:560px){
@@ -115,8 +121,8 @@ button:hover{background:var(--ice)}button:focus-visible{outline-color:var(--ice)
  .hero h1{font-size:122px}.hero .lead{font-size:20px;max-width:22em}
  .routes{width:100%;display:grid;grid-template-columns:repeat(3,1fr);padding:0 40px 30px;gap:0 32px}
  .routes>header{grid-column:1/-1;padding:36px 0 20px}.task,.task:first-of-type{border-top:2px solid var(--ink);padding:16px 0 20px;font-size:15px;line-height:1.4}
- .task h3{font-size:34px}.task .q{font-size:16px}.task dl,.push{grid-template-columns:5em minmax(0,1fr)}
- .band{padding:40px}h2{font-size:52px}.nums b{font-size:56px}.ai h3{font-size:32px;margin:24px 0 12px}.ai{font-size:15px}.flow b{font-size:44px}.ai .src{margin-top:16px}.pl{font-size:15px;gap:20px 36px}.run{margin:22px 0}
+ .task h3{font-size:34px}.task .q{font-size:16px}.task dl{grid-template-columns:5em minmax(0,1fr)}
+ .band{padding:40px}h2{font-size:52px}.nums b{font-size:56px}.ai h3{font-size:32px;margin:24px 0 12px}.ai,.u82{font-size:15px}#map82{margin-top:20px}.cap{padding:11px 0}.cap h3{font-size:26px}.lvl b{font-size:22px;margin-bottom:5px}.lvl i{height:18px}.so{font-size:28px;padding:16px 20px;margin:12px 0 16px}.flow b{font-size:44px}.ai .src{margin-top:16px}.pl{font-size:15px;gap:20px 36px}.run{margin:22px 0}
  .all li{padding:9px 0}.bar{margin-bottom:12px}.bar i{height:24px}.time{margin:22px 0}button{display:none}
  .band,.task{break-inside:avoid}
 }
@@ -156,6 +162,14 @@ button:hover{background:var(--ice)}button:focus-visible{outline-color:var(--ice)
    <li><strong>So the question is:</strong> which of the six problems above will still be open in two years, and which one can nine people like us reach first?</li></ul></div>
  </div>
  <p class="src">Sources: <a href="https://en.globes.co.il/en/article-israeli-cybersecurity-startups-raise-51b-in-2026-1001566789">Globes</a> on seed rounds, <a href="https://www.calcalistech.com/ctechnews/article/hj00hwbxgqe">CTech</a> on Zenity and Cisco, <a href="https://calcalistech.com/ctechnews/article/nu6ccmpyw">CTech</a> on Palo Alto Networks.</p>
+</div></section>
+
+<section class="band u82"><div class="in">
+ <div class="nh"><h2>What 8200 does, and how close AI gets us</h2>
+ <p>Nearly half the founders of cyber companies sold for over $100M in the past decade served in 8200. The rest did not. Alumni companies include Check Point, CyberArk and Wiz. This map uses published sources only, and the ratings are our own estimate, there to be argued with.</p></div>
+ <div id="map82"></div>
+ <p class="so">So we don’t compete on secrets or on breaking in. We compete on reading, building and trust, and we hire the person who can tell when the AI is wrong.</p>
+ <p class="src">Sources: <a href="https://www.calcalistech.com/ctechnews/article/sjltwsk2kg">CTech and Ibex Investors</a> on founders, <a href="https://en.wikipedia.org/wiki/Unit_8200">Wikipedia</a> on the unit, <a href="https://darpa.mil/news/2025/aixcc-results">DARPA</a> and <a href="https://www.anthropic.com/research/mythos-preview">Anthropic</a> on AI finding software flaws.</p>
 </div></section>
 
 <section class="band all"><div class="in">
@@ -225,39 +239,38 @@ button:hover{background:var(--ice)}button:focus-visible{outline-color:var(--ice)
 {
 const T=[
  {id:'ground',n:'What cyber is',h:.30,q:'What is cyber, in words your mother would understand?',
-  b:'Ten guiding answers, two sentences each.',l:['What exactly is being protected?','Who attacks, and what do they want?','How do they usually get in?','What does an attack cost a company?','Who in the company is responsible?','How is cyber different from IT?','Where does defence fail most often?','How do cyber companies make money?','Why is Israel strong in it?','What has AI changed?'],
-  p:'Tell one real attack in two minutes. Who lost money, who got blamed, and who got paid to fix it?'},
+  b:'Your view on five questions. They are inspiration, not a test.',l:['If every system can be broken, what does security really sell: protection, time or trust?','An attacker has to succeed once and a defender every time. Could AI turn that around?','When does an attack stop being a technical fault and become a business, legal or national crisis?','Who really pays for weak security: the company, its customers, the insurer or the state?','What will be worth attacking in 2030 that doesn’t exist today?']},
  {id:'technologies',n:'Technologies',h:.24,q:'Which technologies does a company actually run to protect itself?',
-  b:'Ten technologies on one page. For each one:',l:['What it protects','How it works, in one sentence','The market leader and one Israeli company','Who in the company uses it every day'],
-  p:'Which of the ten could AI make worthless within three years?'},
+  b:'Ten technologies on one page. For each one:',l:['What it protects','How it works, in one sentence','The market leader and one Israeli company','Who in the company uses it every day']},
  {id:'areas',n:'Areas of cyber',h:.34,q:'What are the areas of cyber? Start with eight: cloud, identity, data, network, endpoint, applications, industrial systems and fraud.',
-  b:'One map of the eight areas. For each one:',l:['Three leading companies','Crowded, open or dying','One problem nobody has solved well'],
-  p:'Which of the eight changes most once AI agents do the work? That is where we look first.'},
+  b:'One map of the eight areas. For each one:',l:['Three leading companies','Crowded, open or dying','One problem nobody has solved well']},
  {id:'agentic',n:'Agentic cyber',h:.40,q:'What is agentic cyber? Cover three sides: agents that attack, agents that defend, and agents that need protecting.',
-  b:'One real example of each side, and five answers.',l:['What can an agent do that ordinary software can’t?','What access do companies give their agents?','What has already gone wrong?','Which five companies protect agents?','What is still unsolved?'],
-  p:'In 2025 Anthropic reported a spying campaign in which AI did 80 to 90% of the work. What breaks when both sides run without people?',s:'https://anthropic.com/news/disrupting-AI-espionage'},
+  b:'One real example of each side, and five answers.',l:['What can an agent do that ordinary software can’t?','What access do companies give their agents?','What has already gone wrong?','Which five companies protect agents?','What is still unsolved?']},
  {id:'no-background',n:'No background',h:.25,q:'Why can people with no cyber background do this nowadays, and what must they still know?',
-  b:'Five reasons, two lists and three names.',l:['Five things that changed and make it possible now','Ten concepts all nine of us must learn','The roles we must hire, starting with the CEO','Three cyber companies started by outsiders'],
-  p:'AI alone is not our entry ticket. So what is?'},
+  b:'Five reasons, two lists and three names.',l:['Five things that changed and make it possible now','Ten concepts all nine of us must learn','The roles we must hire, starting with the CEO','Three cyber companies started by outsiders']},
  {id:'money',n:'Exits and funding',h:.37,q:'In which areas did Israeli companies really exit or raise money in the last three years?',
-  b:'Twelve deals in one table: six exits and six funding rounds.',l:['Company, area and year founded','Exit price or money raised','Buyer or lead investor','Below the table: the three hottest areas'],
-  p:'Where is the money already late, and where is it still early?'},
+  b:'Twelve deals in one table: six exits and six funding rounds.',l:['Company, area and year founded','Exit price or money raised','Buyer or lead investor','Below the table: the three hottest areas']},
  {id:'fast-exits',n:'Fast exits',h:.29,q:'Which Israeli cyber companies were bought within two years of being founded?',
-  b:'Ten companies. For each one:',l:['Age and price at the deal','The buyer, and why it bought','Team size and money raised','What the founders did before'],
-  p:'Were they bought for the product, the people, or to keep them from a rival?'},
+  b:'Ten companies. For each one:',l:['Age and price at the deal','The buyer, and why it bought','Team size and money raised','What the founders did before']},
  {id:'buyers',n:'The buyers',h:.33,q:'Who signs the cheque for security, and what makes them sign?',
-  b:'Two real conversations with a security chief or IT manager, five answers from each.',l:['What are your three biggest worries?','Who approves the budget?','What did you buy last, and why?','How long did it take to buy?','Would you buy from a startup with no customers?'],
-  p:'What did they buy that they regret, and what do they still do in Excel?'},
+  b:'Two real conversations with a security chief or IT manager, five answers from each.',l:['What are your three biggest worries?','Who approves the budget?','What did you buy last, and why?','How long did it take to buy?','Would you buy from a startup with no customers?']},
  {id:'rules',n:'Law and rules',h:.27,q:'Which laws force companies to spend on security?',
-  b:'One page on three laws: NIS2 and DORA in Europe, and Amendment 13 to Israel’s privacy law.',l:['Who must comply?','What do they have to do or buy?','What is the fine?','Since when, or from when?'],
-  p:'We all have day jobs. Who owns an idea one of us has on a Tuesday night? Read your own contract first.'}
+  b:'One page on three laws: NIS2 and DORA in Europe, and Amendment 13 to Israel’s privacy law.',l:['Who must comply?','What do they have to do or buy?','What is the fine?','Since when, or from when?']}
 ];
 const $=s=>document.querySelector(s);
-$('#routes').insertAdjacentHTML('beforeend',T.map(t=>`<article class="task" id="${t.id}"><h3>${t.n}</h3><p class="q">${t.q}</p><dl><dt>Bring</dt><dd>${t.b}<${t.l[0].endsWith('?')?'ol':'ul'}>${t.l.map(x=>`<li>${x}</li>`).join('')}</${t.l[0].endsWith('?')?'ol':'ul'}></dd><div class="push"><dt>Challenge</dt><dd>${t.p}${t.s?` <a href="${t.s}">Source</a>`:''}</dd></div></dl></article>`).join(''));
+$('#routes').insertAdjacentHTML('beforeend',T.map(t=>`<article class="task" id="${t.id}"><h3>${t.n}</h3><p class="q">${t.q}</p><dl><dt>Bring</dt><dd>${t.b}<${t.l[0].endsWith('?')?'ol':'ul'}>${t.l.map(x=>`<li>${x}</li>`).join('')}</${t.l[0].endsWith('?')?'ol':'ul'}></dd></dl></article>`).join(''));
 $('#bars').innerHTML=[['Genie Security',5.5,'About six months old. Bought by Cyera for about $50M'],['Aegis',9,'Nine months old. Bought by Upwind for tens of millions, in shares'],['Fabrix',12,'About one year old. Bought by Silverfort for an estimated tens of millions'],['Koi Security',22,'Founded in 2024. Bought by Palo Alto Networks for about $400M']]
  .map(([n,m,d])=>`<div class="bar"><i style="width:${m/22*100}%"></i><b>${n}</b>${d}</div>`).join('');
+$('#map82').innerHTML=[
+ ['Trust under pressure','Many founding teams met during their service.',5,'We already have it','Nine people who served together. No AI needed.'],
+ ['Reading everything','Signals and open sources, sorted to find the one line that matters.',4,'Close','Agents can read logs, contracts and reports day and night. We choose what to look for.'],
+ ['Building for a mission','Young teams learn fast and write the tool they need.',4,'Close','AI coding gives us a working prototype without a development team. A product that customers trust still needs real engineers.'],
+ ['Finding weak spots','Research into flaws in software and systems.',3,'Closing fast','In a 2025 DARPA contest, AI systems found 54 of 63 planted flaws at about $152 a task. In 2026 Anthropic said its engineers with no formal security training had used AI to get working exploits overnight. The strongest tools are restricted, and an expert must check the results.'],
+ ['Thinking like an attacker','Years of practice against real opponents.',2,'Partly','Agents repeat known attacks well. The original idea still comes from experience, so we hire it.'],
+ ['Secret access and code breaking','Classified operations, interception and decryption.',0,'Not ours','No AI gives us this, and it would be illegal for us to try. We leave it alone.']
+].map(([n,d,k,v,w])=>`<div class="cap"><div><h3>${n}</h3><p>${d}</p></div><div class="lvl"><b>${v}</b><span role="img" aria-label="${k} out of 5">${[1,2,3,4,5].map(i=>`<i class="${i<=k?'f':''}"></i>`).join('')}</span></div><p>${w}</p></div>`).join('');
 $('#copy').onclick=async e=>{
- const s='March7 Initiative: homework for the first meeting\nTake one route, give it 90 minutes, teach it in five.\n\n'+T.map(t=>`*${t.n}*\n${t.q}\nBring: ${t.b}\n${t.l.map(x=>'- '+x).join('\n')}\nChallenge: ${t.p}`).join('\n\n')+'\n\n*Our focus: AI security*\nTraditional cyber belongs to the giants. AI agents are new for everyone. They can be tricked, leak, go untested, act without explanation, hold too much access or run out of control. Which of these six will still be open in two years?\n\n*Everyone: where in AI security can we enter?*\nWho is hurting? What do they do about it today? Why now? Why us? What kills it?\nSend your five lines the evening before.';
+ const s='March7 Initiative: homework for the first meeting\nTake one route, give it 90 minutes, teach it in five.\n\n'+T.map(t=>`*${t.n}*\n${t.q}\nBring: ${t.b}\n${t.l.map(x=>'- '+x).join('\n')}`).join('\n\n')+'\n\n*Our focus: AI security*\nTraditional cyber belongs to the giants. AI agents are new for everyone. They can be tricked, leak, go untested, act without explanation, hold too much access or run out of control. Which of these six will still be open in two years?\n\n*Everyone: where in AI security can we enter?*\nWho is hurting? What do they do about it today? Why now? Why us? What kills it?\nSend your five lines the evening before.';
  const b=e.currentTarget;
  try{await navigator.clipboard.writeText(s);b.textContent='Copied, paste it in the group'}catch{b.textContent='Copying is blocked here'}
  setTimeout(()=>b.textContent='Copy the homework as text',3000)};
